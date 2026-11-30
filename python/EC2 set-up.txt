@@ -1,0 +1,28 @@
+# training the Deep IV on EC2
+1) set-up EC2 instance with Anaconda (instance: c6i.16xlarge)
+ $ conda create -n deepiv python=3.9
+ $ conda activate deepiv
+ $ conda install jupyter notebook
+ $ conda install -c conda-forge jupyterlab_execute_time
+ $ conda install tensorflow==2.6.0
+ $ conda install keras
+ $ conda install conda-forge::econml
+ $ conda install matplotlib
+ $ pip install pyarrow
+ $ conda install conda-forge::tqdm
+ $ conda install numpy==1.23.4
+
+1) set-up EC2 instance with Anaconda (instance: g5.8xlarge)
+ $ conda create -n deepiv python=3.9
+ $ conda activate deepiv
+ $ conda install tensorflow==2.6.0
+ $ conda install conda-forge::econml
+ $ conda install keras-gpu
+ $ conda install jupyter notebook
+ $ conda install -c conda-forge jupyterlab_execute_time
+ $ conda install matplotlib
+ $ pip install pyarrow
+ $ conda install conda-forge::tqdm
+ $ conda install keras
+ $ conda install pandas==1.2.5
+

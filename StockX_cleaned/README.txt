@@ -1,0 +1,1 @@
+Products: 1357 rows; 1356 unique IDs. Sales: 213390 observations. Join on product_id and source_row. Products/Sales numeric prices divided by 100; Variants/Other_fields retain original units. UTC timestamps retained. No deduplication or imputation. Observed sales are not necessarily complete history.
